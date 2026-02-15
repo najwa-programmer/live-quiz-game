@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Stress Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="start">
+  <h1>Stress Game</h1>
+  <input id="name" placeholder="Your name">
+  <button onclick="join()">Start</button>
+</div>
+
+<div id="game" class="hidden">
+  <h2 id="questionNumber"></h2>
+  <img id="image">
+  <h1 id="timer"></h1>
+
+  <div id="choices">
+    <button onclick="answer('A')">A</button>
+    <button onclick="answer('B')">B</button>
+    <button onclick="answer('C')">C</button>
+    <button onclick="answer('D')">D</button>
+  </div>
+
+  <h3 id="result"></h3>
+  <h2>Ranking</h2>
+  <ul id="scores"></ul>
+</div>
+
+<div id="end" class="hidden">
+  <h1>🏆 Winner</h1>
+  <ul id="final"></ul>
+  <button onclick="location.reload()">Play Again</button>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="client.js"></script>
+</body>
+</html>
